@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/db/dbconnect.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/models/register_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/index.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/models/login_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/views/footer.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/views/header.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/views/res/style.css</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/login.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/models/logout_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/views/res/bannerbg.jpg</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/models/add_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/views/res/logo.png</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/models/load_account_posts.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/timeline.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Quisidodb/models/load_all_post.php</file>
+        </group>
+    </open-files>
+</project-private>

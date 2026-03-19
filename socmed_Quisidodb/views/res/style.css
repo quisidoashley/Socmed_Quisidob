@@ -1,0 +1,150 @@
+body{
+    background-color:#343b3a;
+    font-family: 'Calibri';
+}
+.registration-form{
+    background-color: #5b5e5f;
+    padding:1em;
+    width:30%;
+    margin: 2em auto;
+}
+input{
+    display:block;
+    width: 60%;
+    margin: .5em auto;
+    padding:.5em;
+    margin-top: .1em;
+    border-radius:5px;
+    border:.1em solid ;
+}
+label{
+    font-size: .8em;
+    text-align: center;
+       
+}
+input [type='submit']{
+    background-color: #009688;
+    color: wheat;
+}
+.navbar{
+    background-color: #252f2b;
+}
+.right-nav{
+    text-align: right;
+    display:inline-block;
+    width:25%;
+    margin: 0px;
+}
+.right-nav li{
+    list-style-type: none;
+    display:inline-block;
+    padding:1em;
+}
+.right-nav li:hover{
+    background-color: #d6eded;
+}
+.right-nav li:active{
+    background-color: #d6eded;
+}
+.left-nav{
+    text-align: left;
+    display:inline-block;
+    width:65%;
+}
+.left-nav li{
+    list-style-type: none;
+    display:inline-block;
+    padding:1em;
+}
+.left-nav li:hover{
+    background-color: #daeded;
+}
+.left-nav li:active{
+    background-color: #daeded;
+}
+.logo{
+    background-image:url('logo.jpg');
+    background-size:120%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width:1em;
+}
+a{
+    text-decoration:none;
+    color: #ffffff;
+}
+.title{
+    font-size: 1.2em;
+    font-weight:bold;
+    text-align: center;
+    color: #e8f3f3;
+}
+.alert{
+    font-size: .8em;
+    font-weight: bold;
+    text-align: center;
+    color: #f05555
+}
+.container{  
+    width:98%;
+    overflow: hidden;
+    position: relative;
+    margin:auto;
+    margin: 25px;
+    background-color: #3b444b ;
+}
+.banner{
+    min-height:60vh;
+    position: relative;
+    background-image: url('bannerbg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 99%;
+}
+.profile-pic{
+    background-color: #ffffff;
+    width: 30vh; height: 30vh;
+    border-radius: 200px;
+    position: absolute;
+    top: 10vh; left: 2vh;
+    background-image: url('w.jpg');
+    background-position: center;
+}
+#name{
+        padding:0px;
+        margin: 0px;
+        position: relative;
+        top:0.2vh;  
+        left:1vh;
+        font-size:2em;
+        color:#fff;      
+}
+#post-container{
+    width: 100%;
+    margin: auto;
+    margin-top: 10vh;
+    box-sizing: border-box;
+}
+#post{
+    width: 100%;
+    margin: 30px auto;
+    box-sizing: border-box;
+}
+#post-area{
+    width: 97%;
+    height: 3em;
+    resize: none;
+    margin: auto 30px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.account-post{
+    border:0.2em solid;
+    border-color:#73686a;
+    margin:0.5em ;
+    padding:0.3em;
+}
+.account-name{
+    font-weight:bold;
+}
